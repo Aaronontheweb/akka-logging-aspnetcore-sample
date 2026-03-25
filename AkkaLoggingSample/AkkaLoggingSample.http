@@ -1,0 +1,21 @@
+@host = http://localhost:5044
+
+### Root endpoint - basic async logging
+GET {{host}}/
+Accept: application/json
+
+### Structured logging with order context
+GET {{host}}/orders/42
+Accept: application/json
+
+### All log levels demo
+GET {{host}}/demo/log-levels
+Accept: application/json
+
+### DI-injected service logging
+GET {{host}}/demo/service-logging
+Accept: application/json
+
+### Benchmark: sync Serilog vs async Akka (10,000 messages)
+GET {{host}}/benchmark
+Accept: application/json
